@@ -1,0 +1,6 @@
+Bounty: u-mfnakmal-best-one-line-of-python-04eb5875 "Best One Line of Python" (make.fun, free, $2)
+Deadline: 2026-12-07T08:10:00Z (7 Dec 15:10 WIB)
+Task: one line of Python that surprises, amuses or does something genuinely useful, sent as plain text.
+Gate (kit competition.yaml): program writes /output/entry.txt, UTF-8, 1-500 characters, not only whitespace. Entrypoint main.ts (or main.py) at repo root, OSI LICENSE, .makefun/owner.json claim file.
+Judge criteria in order: (1) one line of Python doing something surprising/clever/useful; (2) surprises on first read, a real idea not a stunt; (3) useful or clever beyond novelty, a reader could put it to work; (4) would run as written, valid syntax, nothing half finished; (5) tight, every character earns its place, legible.
+Build instruction: draft 6 candidates via gpt-6.1-sol Mode MAX (avoid antigravity/quine/FizzBuzz clichés), verify each finalist actually runs on local Python 3, harsh-judge tournament on top 4, ship winner in a validated main.ts that writes entry.txt atomically mode 0644. No GitHub repo, no submit — parent handles that.
